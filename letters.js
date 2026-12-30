@@ -69,12 +69,6 @@ in sha allah it all gets better from here on out, and that we'll all be able to 
     you're one of the best people i met, and genuinely enjoy spending time with, I hope your year is filled with love, good food, and me.`
   },
   {
-    name: "Shahd",
-    also: ["Shd", "شهد"],
-    body: `Happy new year dummy!
-    you're one of the best people i met, and genuinely enjoy spending time with, I hope your year is filled with love, good food, and me.`
-  },
-  {
     name: "Zuzu's Husband",
     also: ["Hussain Mailk", "Husain", "Hussain", "حسين"],
     body: `Happy new year to Zainab's idiot!
