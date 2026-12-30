@@ -47,4 +47,13 @@ in sha allah it all gets better from here on out, and that we'll all be able to 
     body: `Happy new year Reem🩷..
     I hope this year is a great year for you, and I hope all your wishes come true, I love you :)`
   },
+  {
+  name: "Sample",
+    body: `Letters Test`
+  },
+  {name: "Secret",
+   also: "سر", 
+   body: `Hey explorer!
+     You found the secret message! Message me to let me know who found it first!`
+  },
 ];
