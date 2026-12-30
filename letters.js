@@ -41,4 +41,10 @@ in sha allah it all gets better from here on out, and that we'll all be able to 
     
     i love you so very much wallah my sweet boy, in sha allah i'll be celebrating all the new years from here on till my last breath by your side.`
   },
+  {
+    name: "Reem",
+    also: ["ريم"],
+    body: `Happy new year Reem🩷..
+    I hope this year is a great year for you, and I hope all your wishes come true, I love you :)`
+  },
 ];
