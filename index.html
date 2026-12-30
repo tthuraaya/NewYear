@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A letter for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Shantell+Sans:wght@400;600&family=Aref+Ruqaa&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#f3d3d6;--paper:#fffaf0;--env:#e99c9f;--envdark:#d9858b;--ink:#46294a;--seal:#a92f52;--sage:#8fae93;--gold:#f0bd4f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--desk) radial-gradient(#fff8 1.5px,transparent 2px) 0 0/26px 26px;color:var(--ink);font:400 17px/1.7 "Shantell Sans",cursive;display:grid;place-items:center;padding:32px 18px;text-align:center}
+h1{font:400 clamp(2.4rem,9vw,3.6rem)/1.1 "Gochi Hand","Aref Ruqaa",cursive;margin:0 0 10px}
+[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:4px}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:40px;padding:11px 26px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+#find{max-width:420px}
+.stamp{width:86px;height:100px;margin:0 auto 18px;background:var(--paper);border:6px dotted var(--desk);outline:6px solid var(--paper);display:grid;place-items:center;transform:rotate(5deg)}
+#find input{width:100%;background:none;border:0;border-bottom:2.5px solid var(--ink);text-align:center;font-size:1.5rem;padding:6px;margin:22px 0 20px;border-radius:0}
+#msg{min-height:3.4em;margin:14px 0 0}
+</style>
+<section id="find">
+  <div class="stamp" aria-hidden="true">
+    <svg width="62" viewBox="0 0 60 70"><path d="M30 6l5 15 16 1-12 10 4 16-13-9-13 9 4-16L9 22l16-1z" fill="#f0bd4f"/><path d="M12 62q18-10 36 0" stroke="#8fae93" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+  </div>
+  <h1>There's a letter waiting for you</h1>
+  <p>Write your name and I'll find it.</p>
+  <form id="form">
+    <input id="name" aria-label="Your name" autocomplete="off" dir="auto" placeholder="your name" required>
+    <button class="btn">Find my letter</button>
+  </form>
+  <p id="msg" role="status"></p>
+</section>
+
+<style>
+#mail{width:min(88vw,400px)}
+.env{position:relative;width:100%;aspect-ratio:3/2;margin-top:130px;perspective:900px;animation:arrive .8s ease-out}
+@keyframes arrive{from{transform:translateY(-40px) rotate(-6deg);opacity:0}}
+.env>*{position:absolute}
+.back{inset:0;background:var(--envdark);border-radius:10px;box-shadow:0 18px 30px #46294a33}
+.sheet{left:6%;right:6%;top:6%;height:86%;background:var(--paper) repeating-linear-gradient(transparent 0 21px,#46294a22 21px 22px);border-radius:4px;z-index:2;transition:transform 1.5s cubic-bezier(.45,.05,.25,1) .9s}
+.pocket{inset:0;z-index:3;filter:drop-shadow(0 -2px 2px #46294a26)}
+.to{left:0;right:0;bottom:8%;z-index:4;font:400 2rem "Gochi Hand","Aref Ruqaa",cursive}
+.flap{left:0;top:0;width:100%;height:62%;z-index:5;transform-origin:top;transition:transform .9s ease-in-out,z-index 0s .45s}
+.flap svg,.pocket svg{display:block;width:100%;height:100%}
+.seal{z-index:6;left:calc(50% - 34px);top:calc(62% - 40px);width:68px;height:68px;border:0;border-radius:48% 52% 50% 46%;background:var(--seal);color:var(--paper);box-shadow:inset 0 0 0 6px #ffffff26,0 3px 6px #0004;cursor:pointer;font-size:1.7rem;transition:opacity .3s,transform .3s}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .sheet{transform:translateY(-62%)}
+.open .seal{opacity:0;transform:scale(1.4);pointer-events:none}
+</style>
+<section id="mail" hidden>
+  <div class="env" id="env">
+    <div class="back"></div>
+    <div class="sheet"></div>
+    <div class="pocket"><svg viewBox="0 0 300 200" preserveAspectRatio="none"><path d="M0 0L150 116 300 0V190q0 10-10 10H10Q0 200 0 190z" fill="#e99c9f"/><path d="M4 198L150 100 296 198" stroke="#fffaf055" stroke-width="2" fill="none"/></svg></div>
+    <div class="to" id="to" dir="auto"></div>
+    <div class="flap"><svg viewBox="0 0 300 124" preserveAspectRatio="none"><path d="M4 0H296L162 118q-12 10-24 0z" fill="#f2b3b2"/></svg></div>
+    <button class="seal" id="seal" aria-label="Break the seal and open your letter">♥</button>
+  </div>
+  <p id="hint" role="status">Tap the seal to open it.</p>
+</section>
+
+<style>
+#read{width:min(92vw,560px);text-align:start}
+article{background:var(--paper);padding:36px clamp(22px,6vw,48px);border-radius:6px;box-shadow:0 20px 40px #46294a33;transform-origin:top;animation:unfold 1s ease-out}
+@keyframes unfold{from{transform:scaleY(.25) scaleX(.8);opacity:0}}
+article h2{font:400 2.3rem "Gochi Hand","Aref Ruqaa",cursive;margin:0 0 12px}
+#body p{white-space:pre-line;margin:0 0 1em;unicode-bidi:plaintext}
+#sign{font:400 1.7rem "Gochi Hand","Aref Ruqaa",cursive;text-align:end;margin:24px 0 0;unicode-bidi:plaintext}
+#again{display:block;margin:26px auto 0}
+</style>
+<section id="read" hidden>
+  <article>
+    <h2 id="dear" dir="auto" tabindex="-1"></h2>
+    <div id="body"></div>
+    <p id="sign"></p>
+  </article>
+  <button class="btn" id="again">Close the letter</button>
+</section>
+</main>
+
+<script src="letters.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const clean = s => s.normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
+let friend, timer;
+$("form").onsubmit = e => {
+  e.preventDefault();
+  const typed = clean($("name").value);
+  friend = LETTERS.find(l => [l.name, ...(l.also || [])].some(n => clean(n) === typed));
+  if (!friend) { $("msg").textContent = "No letter under that name yet. Try your first name or the nickname I call you."; return; }
+  $("msg").textContent = "";
+  $("to").textContent = "for " + friend.name;
+  $("env").classList.remove("open");
+  $("hint").textContent = "Tap the seal to open it.";
+  $("find").hidden = true; $("mail").hidden = false;
+  $("seal").focus({preventScroll:true});
+};
+$("seal").onclick = () => {
+  $("env").classList.add("open");
+  $("hint").textContent = "Opening…";
+  const wait = matchMedia("(prefers-reduced-motion:reduce)").matches ? 0 : 2900;
+  timer = setTimeout(() => {
+    $("dear").textContent = "Dear " + friend.name + ",";
+    $("body").replaceChildren(...friend.body.trim().split(/\n\s*\n/).map(t => {
+      const p = document.createElement("p"); p.textContent = t; return p;
+    }));
+    $("sign").textContent = window.SIGNATURE;
+    $("mail").hidden = true; $("read").hidden = false;
+    scrollTo(0, 0); $("dear").focus({preventScroll:true});
+  }, wait);
+};
+$("again").onclick = () => { $("read").hidden = true; $("find").hidden = false; $("name").value = ""; };
+</script>
+</body>
+</html>
