@@ -56,4 +56,36 @@ in sha allah it all gets better from here on out, and that we'll all be able to 
    body: `Hey explorer!
      You found the secret message! Message me to let me know who found it first!`
   },
+  {
+    name: "Alaa",
+    also: ["Alla", "الاء", "Alaa Ghaith"],
+    body: `Happy new year to my smart ahh statistician!
+    I genuinely hope you have a great year, filled with straight A's and good memories (esp of Louie's shenganigans)`
+  },
+  {
+    name: "Shahd",
+    also: ["Shd", "شهد"],
+    body: `Happy new year dummy!
+    you're one of the best people i met, and genuinely enjoy spending time with, I hope your year is filled with love, good food, and me.`
+  },
+  {
+    name: "Shahd",
+    also: ["Shd", "شهد"],
+    body: `Happy new year dummy!
+    you're one of the best people i met, and genuinely enjoy spending time with, I hope your year is filled with love, good food, and me.`
+  },
+  {
+    name: "Zuzu's Husband",
+    also: ["Hussain Mailk", "Husain", "Hussain", "حسين"],
+    body: `Happy new year to Zainab's idiot!
+    i hope you have a year filled with good memories and good food.
+    تزوج بنتنا هالسنة لا انتفك`
+  },
+  {
+    name: "Malak",
+    also: ["ملاك"],
+    body: `Happy new year my love!
+    You're one of the best people I have ever met, and dont regret any of the dumb stuff we ever did together,
+    I hope you have a year filled with great skin and hair, good food, and me :)`
+  },
 ];
